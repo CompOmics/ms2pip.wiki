@@ -1,3 +1,4 @@
+# Extended install instructions
 ## Prerequisites
 Install the required Python3 modules, which are listed in `requirements.txt`. If Python3 is the only installed version of Python on your system, you can probably use `pip` instead of `pip3`
 ```
