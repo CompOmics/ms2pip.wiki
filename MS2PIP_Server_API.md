@@ -1,4 +1,4 @@
-# MS2PIP Server API Documentation
+# MS2PIP Server API
 MS2PIP Server can be accessed through the webpage or through a RESTful API. While this page provides an example Python script for contacting the API, the Swagger-generated documentation can be found here: https://iomics.ugent.be/ms2pip/api/.
 
 The following Python function contacts the MS2PIP Server RESTful API:
