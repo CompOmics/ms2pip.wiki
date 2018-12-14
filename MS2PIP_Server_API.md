@@ -20,7 +20,7 @@ def run_ms2pip_server(peptides, frag_method, ptm_list, url='https://iomics.ugent
             return None
 
     # Split-up into batches of 10 000 peptides (maximum MS2PIP Server accepts per request)
-    batch_size = 10000
+    batch_size = 100000
     result = pd.DataFrame()
     for i in list(range(0, len(peptides), batch_size)):
         print("Working on batch {}/{}".format(int(i / batch_size + 1), len(peptides) // batch_size + 1))
