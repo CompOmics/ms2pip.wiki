@@ -19,7 +19,7 @@ def run_ms2pip_server(peptides, frag_method, ptm_list, url='https://iomics.ugent
             print("{} is missing from peptides DataFrame".format(col))
             return None
 
-    # Split-up into batches of 10 000 peptides (maximum MS2PIP Server accepts per request)
+    # Split-up into batches of 100 000 peptides (maximum MS2PIP Server accepts per request)
     batch_size = 100000
     result = pd.DataFrame()
     for i in list(range(0, len(peptides), batch_size)):
