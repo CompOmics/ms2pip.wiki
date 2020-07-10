@@ -1,6 +1,7 @@
 # fasta2speclib: generate MS²PIP-predicted spectral libraries
 
 - [Introduction](#introduction)
+- [Installation](#installation)
 - [Usage](#usage)
   - [Command line interface](#command-line-interface)
   - [Configuration file](#configuration-file)
@@ -36,6 +37,13 @@ Staes, A., Impens, F., Deforce, D., Martens, L., Degroeve, S., Dhaenens, M.§.
 **Removing the Hidden Data Dependency of DIA with Predicted Spectral
 Libraries.** *Proteomics* (2020)  
 [doi: 10.1002/pmic.201900306](https://doi.org/10.1002/pmic.201900306)
+
+---
+
+## Installation
+fasta2speclib is installed alongside MS²PIP. See the
+[MS²PIP README page](https://github.com/compomics/ms2pip_c#installation)
+for installation instructions.
 
 ---
 
